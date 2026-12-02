@@ -50,6 +50,7 @@ Compares the median, variability, and outliers of email lengths.
 
 The project uses a pretrained Hugging Face classification model based on:
 
+- Pre-trained Model [diegovelilla/message-classifier ]
 - TF-IDF (Term Frequency-Inverse Document Frequency)
 - Multinomial Naive Bayes
 - Scikit-learn Pipeline
